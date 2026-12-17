@@ -1,7 +1,9 @@
+import os
+
 import scrapy
 from urllib.parse import urlencode
 
-API_KEY = '***REMOVED***'
+API_KEY = os.environ["SCRAPEOPS_API_KEY"]
 
 def get_scrapeops_url(url):
     payload = {'api_key': API_KEY, 'url': url, 'bypass': 'cloudflare'}

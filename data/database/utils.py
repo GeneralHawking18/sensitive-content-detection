@@ -1,6 +1,8 @@
+import os
+
 from pymongo import MongoClient
 
-client_tie = "mongodb+srv://baochi0212:***REMOVED***@cluster0.1wvuto3.mongodb.net/?retryWrites=true&w=majority"
+client_tie = os.environ["MONGODB_URI"]
 client = MongoClient(client_tie)
 print(client)
 db = client.db_test
